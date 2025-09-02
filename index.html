@@ -1,0 +1,242 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>AdImpact</title>
+  <link rel="stylesheet" href="styles.css" />
+  <link rel="stylesheet" href="https://unpkg.com/aos@2.3.1/dist/aos.css" />
+</head>
+<body>
+  <header class="site-header">
+    <div class="brand">
+      <button class="hamburger" aria-label="Open menu" aria-controls="mobileNav" aria-expanded="false">
+        <span></span><span></span><span></span>
+      </button>
+
+      <a class="logo" href="login.html">AdImpact</a>
+    </div>
+
+    <nav class="desktop-nav">
+      <a href="#">Home</a>
+      <a href="#keyfeatures-title">Features</a>
+      <a href="#">Pricing</a>
+      <a href="#">Contact</a>
+      <a class="btn sign-in" href="login.html">sign in</a>
+    </nav>
+
+    <aside id="mobileNav" class="mobile-drawer" aria-hidden="true">
+      <button class="close-drawer" aria-label="Close menu">&times;</button>
+      <a href="#" onclick="closeNav()">Home</a>
+      <a href="#keyfeatures-title" onclick="closeNav()">Features</a>
+      <a href="#" onclick="closeNav()">Pricing</a>
+      <a href="#" onclick="closeNav()">Contact</a>
+      <a class="btn sign-in" href="login.html" onclick="closeNav()">sign in</a>
+    </aside>
+
+   
+    <div id="scrim" class="scrim"></div>
+  </header>
+
+  <div class="main-content">
+    <section class="hero">
+      <h1>Understand Your Ad Impact</h1>
+      <p>Start extracting actionable feedback from video comments with GPT-powered analysis.</p>
+      <div class="hero-buttons">
+        <button class="primary">Start Free Trial</button>
+        <button class="secondary">Watch Intro &gt;</button>
+      </div>
+    </section>
+
+    <div class="section">
+      <div class="text-left">
+        <h1>Get Real-Time Campaign Insights</h1>
+        <p>Track sentiment and suggestions as soon as they arrive.</p>
+        <button class="primary">Analyze Video</button>
+      </div>
+
+      <div class="image-right">
+        <div class="slider">
+          <div class="slides">
+            <img src="img.png" alt="Slide 1" />
+            <img src="imgs.png" alt="Slide 2" />
+            <img src="live.png" alt="Slide 3" />
+          </div>
+
+          <button class="prev">&#10094;</button>
+          <button class="next">&#10095;</button>
+        </div>
+      </div>
+    </div>
+
+    <section class="dashboard-section">
+      <div class="left-column">
+        
+        <div class="dashboard-box">
+          <img src="live.png" alt="Live Dashboard" />
+        </div>
+
+       
+        <div class="suggestions-box">
+          <h3>Top Suggestions</h3>
+          <ul>
+            <li>Improve audio clarity</li>
+            <li>Make thumbnails more engaging</li>
+            <li>Provide subtitles for accessibility</li>
+          </ul>
+          <a href="#" class="see-more">See more &gt;</a>
+        </div>
+      </div>
+
+      <div class="right-column">
+        <div class="feature-box extract-box">
+          <h3>ElSight Extract</h3>
+          <p>Quickly extract actionable insights from all campaign data.</p>
+
+          <div class="row">
+            <span class="label">Positive</span>
+            <span class="value">50%</span>
+          </div>
+          <div class="row">
+            <span class="label">Neutral</span>
+            <span class="value">20%</span>
+          </div>
+          <div class="row">
+            <span class="label">Negative</span>
+            <span class="value">15%</span>
+          </div>
+          <div class="row">
+            <span class="label">Suggestion</span>
+            <span class="value">10%</span>
+          </div>
+          <div class="row">
+            <span class="label">Drawback</span>
+            <span class="value">5%</span>
+          </div>
+        </div>
+
+        <div class="feature-box">
+          <h3>Multiple Languages</h3>
+          <p>Support for 25+ languages with real-time analysis.</p>
+        </div>
+      </div>
+    </section>
+
+    <section class="landing-hero">
+      <div class="landing-hero__inner">
+        <div class="landing-hero__content">
+          <div class="landing-hero__eyebrow">Powerful</div>
+          <h1 class="landing-hero__title">Powerful Analytics at<br/>Your Fingertips</h1>
+          <p class="landing-hero__subtitle">
+            The easiest way to extract key insights from comments across multiple languages.
+          </p>
+          <button class="landing-hero__cta">Start Free Trial</button>
+        </div>
+
+        <div class="landing-hero__media">
+          <img class="landing-hero__img" alt="Analytics illustration" src="img.png" />
+        </div>
+      </div>
+    </section>
+  </div>
+
+   <!-- Key Features -->
+<section class="keyfeatures" aria-labelledby="keyfeatures-title">
+  <div class="keyfeatures__container">
+    <h2 id="keyfeatures-title" class="keyfeatures__heading">Key Features</h2>
+
+    <div class="keyfeatures__grid">
+      <article class="keyfeature">
+        <div class="keyfeature__icon" aria-hidden="true">
+          <svg xmlns="http://www.w3.org/2000/svg" fill="currentColor" viewBox="0 0 24 24">
+            <path d="M9 2a1 1 0 0 0 0 2h1v2H7a5 5 0 0 0-5 5v5a5 5 0 0 0 5 5h10a5 5 0 0 0 5-5v-5a5 5 0 0 0-5-5h-3V4h1a1 1 0 1 0 0-2H9zM7 10a1 1 0 1 1 0 2 1 1 0 0 1 0-2zm10 0a1 1 0 1 1 0 2 1 1 0 0 1 0-2z"/>
+          </svg>
+        </div>
+        <h3 class="keyfeature__title">GPT-4 Analysis</h3>
+        <p class="keyfeature__text">Leverage advanced GPT-4 to extract insight from video comments.</p>
+      </article>
+
+      <article class="keyfeature">
+        <div class="keyfeature__icon" aria-hidden="true">
+          <svg xmlns="http://www.w3.org/2000/svg" fill="currentColor" viewBox="0 0 24 24">
+            <path d="M21 11.5a8.38 8.38 0 0 1-1.84 5.25A8.5 8.5 0 0 1 4 12a8.5 8.5 0 0 1 17 0z"/>
+            <path d="M5.09 18.91A9.93 9.93 0 0 0 12 21a9.93 9.93 0 0 0 6.91-2.09L22 22 5.09 18.91z"/>
+          </svg>
+        </div>
+        <h3 class="keyfeature__title">Comment Ingestion</h3>
+        <p class="keyfeature__text">Collect thousands of comments in just minutes.</p>
+      </article>
+
+      <article class="keyfeature">
+        <div class="keyfeature__icon" aria-hidden="true">
+          <svg xmlns="http://www.w3.org/2000/svg" fill="currentColor" viewBox="0 0 24 24">
+            <path d="M8 4a4 4 0 0 0-4 4v1a4 4 0 0 0 4 4H9v7h1a3 3 0 0 0 3-3V7a3 3 0 0 0-3-3H8zm8 0a4 4 0 0 1 4 4v1a4 4 0 0 1-4 4h-1v7h-1a3 3 0 0 1-3-3V7a3 3 0 0 1 3-3h2z"/>
+          </svg>
+        </div>
+        <h3 class="keyfeature__title">Insights Extraction</h3>
+        <p class="keyfeature__text">Identify drawbacks, suggestions, and more instantly.</p>
+      </article>
+
+      <article class="keyfeature">
+        <div class="keyfeature__icon" aria-hidden="true">
+          <svg xmlns="http://www.w3.org/2000/svg" fill="currentColor" viewBox="0 0 24 24">
+            <path d="M5 3h2v18H5V3zm6 8h2v10h-2V11zm6-6h2v16h-2V5z"/>
+          </svg>
+        </div>
+        <h3 class="keyfeature__title">Excel/PDF Exports</h3>
+        <p class="keyfeature__text">Export insights to Excel or PDF format conveniently.</p>
+      </article>
+
+      <article class="keyfeature">
+        <div class="keyfeature__icon" aria-hidden="true">
+          <svg xmlns="http://www.w3.org/2000/svg" fill="currentColor" viewBox="0 0 24 24">
+            <path d="M12 2a10 10 0 1 0 0 20 10 10 0 0 0 0-20zm0 2c1.93 0 3.68.78 4.95 2.05C14.95 8.14 13.59 9 12 9c-1.59 0-2.95-.86-4.95-2.95A6.978 6.978 0 0 1 12 4zm0 16c-1.93 0-3.68-.78-4.95-2.05C9.05 15.86 10.41 15 12 15c1.59 0 2.95.86 4.95 2.95A6.978 6.978 0 0 1 12 20z"/>
+          </svg>
+        </div>
+        <h3 class="keyfeature__title">Multi-Language</h3>
+        <p class="keyfeature__text">Process comments in over 20 different languages.</p>
+      </article>
+
+      <article class="keyfeature">
+        <div class="keyfeature__icon" aria-hidden="true">
+          <svg xmlns="http://www.w3.org/2000/svg" fill="currentColor" viewBox="0 0 24 24">
+            <path d="M12 22a2 2 0 0 0 2-2H10a2 2 0 0 0 2 2zm6-6V11c0-3.07-1.63-5.64-4.5-6.32V4a1.5 1.5 0 0 0-3 0v.68C7.63 5.36 6 7.92 6 11v5l-2 2v1h16v-1l-2-2z"/>
+          </svg>
+        </div>
+        <h3 class="keyfeature__title">Alerts</h3>
+        <p class="keyfeature__text">Receive automatic daily notifications in the inbox.</p>
+      </article>
+    </div>
+
+    <div class="keyfeatures__cta">
+      <a class="keyfeatures__button" href="#">Start Free Trial</a>
+    </div>
+  </div>
+</section>
+
+<section class="reverse-video-section">
+  <div class="reverse-video__container">
+    <div class="reverse-video__text">
+      <h2>See Ad Impact in Action</h2>
+      <p>Discover how our platform helps you understand audience sentiment and extract powerful insights in real time.</p>
+      <div class="reverse-video__buttons">
+        <a href="#" class="btn-primary">Start Free Trial</a>
+        <a href="#" class="btn-secondary">Learn More</a>
+      </div>
+    </div>
+
+    <!-- Right Video Content -->
+    <div class="reverse-video__media">
+      <video autoplay muted loop playsinline class="reverse-video" id="reverseVideo">
+        <source src="your-video.mp4" type="video/mp4" />
+        Your browser does not support the video tag.
+      </video>
+    </div>
+  </div>
+</section>
+
+     <script src="script.js" defer>
+      
+  </script>
+</body>
+</html>
